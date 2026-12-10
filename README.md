@@ -1,8 +1,8 @@
 ## Thabang Mashinini-Sekgoto
 
-I've always wanted to be a scientist. Give me the hardest problem and I'll try to make it simple enough for anyone to use.
+I'm passionate about Computer science and Astrophysics. Give me the hardest problem and I'll try to make it simple enough for anyone to use.
 
-I'm a data scientist from Soshanguve, South Africa. I build because I enjoy building, and I write because I love the moment someone understands.
+I'm a Applied Research Scientist from Soshanguve, South Africa. I build because I enjoy building, and I write because I love the moment someone understands.
 
 ### Questions I'm working on
 
